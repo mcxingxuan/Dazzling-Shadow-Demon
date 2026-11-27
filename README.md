@@ -1,6 +1,6 @@
 【DSDemon】炫影恶魔
 
-全称Dazzle Shadow Demon
+全称Dazzling Shadow Demon
 
 有着超多怪物的生存整合
 
