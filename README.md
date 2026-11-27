@@ -1,3 +1,11 @@
+【DSDemon】Dazzling Shadow Demon
+
+Full name: Dazzling Shadow Demon
+
+A survival integration with lots of monsters
+
+The goal is to survive when surrounded by a horde of monsters
+
 【DSDemon】炫影恶魔
 
 全称Dazzling Shadow Demon
@@ -6,6 +14,3 @@
 
 目标就是在一群怪物围攻的情况下生存下去
 
-A survival mod packed with tons of monsters.
-
-The goal is to survive while being surrounded by a horde of them.
