@@ -14,3 +14,6 @@ The goal is to survive when surrounded by a horde of monsters
 
 目标就是在一群怪物围攻的情况下生存下去
 
+其他链接：
+
+https://dazzlingshadow.rth1.xyz
